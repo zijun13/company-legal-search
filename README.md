@@ -1,13 +1,14 @@
-# VETRA Admin Dashboard Mockup
+# 公司法人信息查询页面
 
-Single-page admin dashboard mockup built with React, TypeScript, and Vite.
+Single-page company legal representative lookup page built with React, TypeScript, and Vite.
 
 ## Included
 
-- Screenshot-inspired left navigation and brand block
-- Right-side configuration panel with knowledge base tags
-- Quick group cards for testing workflow presets
+- Company name search form
+- Example legal representative result cards
+- Company status, credit code, capital, date, address, and business scope display
 - Responsive layout for desktop and mobile widths
+- Local static example data only
 
 ## Scripts
 
@@ -20,3 +21,14 @@ Single-page admin dashboard mockup built with React, TypeScript, and Vite.
 1. Install dependencies with `npm install`
 2. Start the app with `npm run dev`
 3. Open `http://localhost:5173/`
+
+## Public URL
+
+After publishing to GitHub Pages, the page is available at:
+
+`https://zijun13.github.io/company-legal-search/`
+
+## Deployment
+
+This repository includes a GitHub Actions workflow at `.github\workflows\deploy.yml`.
+Push the project to the `main` branch of `zijun13/company-legal-search`, then enable GitHub Pages with **GitHub Actions** as the source in the repository settings.
